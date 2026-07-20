@@ -1,0 +1,165 @@
+﻿/* ========= CONFIGURACION GENERAL ========= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f7eef4;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #0A3D91;
+}
+
+/* ========= MENU ========= */
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: linear-gradient(90deg, #0A3D91, #FF1493);
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+}
+
+li {
+    float: left;
+}
+
+    li a {
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 18px 30px;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        li a:hover {
+            background-color: #ff69b4;
+        }
+
+.active {
+    background-color: #ff1493;
+}
+
+/* ========= TITULOS ========= */
+
+h1 {
+    text-align: center;
+    color: #ff1493;
+    font-size: 50px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* ========= CONTENEDORES ========= */
+
+div {
+    margin-top: 10px;
+}
+
+/* ========= GRIDVIEW ========= */
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+}
+
+th {
+    background-color: #ff1493;
+    color: white;
+    padding: 14px;
+    font-size: 20px;
+    border: 1px solid white;
+}
+
+td {
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #999;
+    font-size: 18px;
+}
+
+tr:nth-child(even) {
+    background-color: #f3d8e8;
+}
+
+tr:hover {
+    background-color: #ffd8ef;
+}
+
+/* ========= LABELS ========= */
+
+label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ========= TEXTBOXES ========= */
+
+input[type=text] {
+    width: 320px;
+    padding: 12px;
+    border: 2px solid #ff69b4;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* ========= BOTONES ========= */
+
+input[type=submit],
+input[type=button] {
+    background: linear-gradient(45deg,#ff1493,#ff69b4);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    margin: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    input[type=submit]:hover,
+    input[type=button]:hover {
+        background: linear-gradient(45deg,#0A3D91,#55baff);
+        transform: scale(1.05);
+    }
+
+/* ========= HOME ========= */
+
+.imagenBiblioteca {
+    text-align: center;
+    margin-top: 30px;
+}
+
+    .imagenBiblioteca img {
+        width: 450px;
+        max-width: 90%;
+        border-radius: 20px;
+        box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+    }
+
+.descripcion {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #0A3D91;
+}
+
+/* ========= FORMULARIOS ========= */
+
+form {
+    width: 100%;
+}
+
+/* ========= ESPACIADO ========= */
+
+br {
+    margin-bottom: 10px;
+}
